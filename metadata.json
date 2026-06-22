@@ -1,0 +1,6 @@
+{
+  "name": "Template Vazio",
+  "description": "Um template React limpo e moderno integrado com Tailwind CSS pronto para desenvolvimento e download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
